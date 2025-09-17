@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etiquetas HTML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p class="info">Autor: Fabricio Quillupangui | Fecha: 17/09/2025</p>
+
+    <h1>Etiquetas HTML</h1>
+    <p>En esta página aprenderemos diferentes etiquetas de HTML, explicando para qué sirven y mostrando ejemplos de uso.</p>
+
+    <h2>Etiquetas básicas</h2>
+
+    <div class="etiqueta" style="background-color:#FFDAB9;">
+        <h3>&lt;h1&gt; a &lt;h6&gt;: Encabezados</h3>
+        <p>Sirven para definir títulos de distintos niveles.</p>
+        <div class="example">
+            <h1>Encabezado 1</h1>
+            <h2>Encabezado 2</h2>
+            <h3>Encabezado 3</h3>
+            <h4>Encabezado 4</h4>
+            <h5>Encabezado 5</h5>
+            <h6>Encabezado 6</h6>
+        </div>
+    </div>
+
+    <div class="etiqueta" style="background-color:#E0FFFF;">
+        <h3>&lt;p&gt;: Párrafo</h3>
+        <p>Se usa para escribir texto en párrafos.</p>
+        <div class="example">
+            <p>Este es un ejemplo de párrafo en HTML.</p>
+            <p>Segundo ejemplo: los párrafos separan bloques de texto.</p>
+            <p>Tercer ejemplo: podemos aplicar estilos CSS a cada párrafo.</p>
+        </div>
+    </div>
+
+    <div class="etiqueta" style="background-color:#F0E68C;">
+        <h3>&lt;a&gt;: Enlaces</h3>
+        <p>Crea un hipervínculo a otra página.</p>
+        <div class="example">
+            <a href="https://www.google.com" target="_blank">Ir a Google</a>
+            <a href="https://www.wikipedia.org" target="_blank">Ir a Wikipedia</a>
+            <a href="https://www.github.com" target="_blank">Ir a GitHub</a>
+        </div>
+    </div>
+
+    <div class="etiqueta" style="background-color:#FFE4E1;">
+        <h3>&lt;img&gt;: Imágenes</h3>
+        <p>Permite insertar imágenes.</p>
+        <div class="example">
+            <img src="https://lenguajecss.com/css/introduccion/que-es-css/que-es-css.webp" alt="Imagen de ejemplo">
+            <img src="https://kinsta.com/es/wp-content/uploads/sites/8/2023/06/css-image-styling-1024x512.jpg" alt="Segundo ejemplo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRePQicetUQSrjdPj8XQSDGwnOR7FhUpZW8Sg&s" alt="Tercer ejemplo">
+        </div>
+    </div>
+
+    <div class="etiqueta" style="background-color:#D8BFD8;">
+        <h3>&lt;ul&gt; y &lt;ol&gt;: Listas</h3>
+        <p>Las listas desordenadas usan &lt;ul&gt; y las ordenadas usan &lt;ol&gt;.</p>
+        <div class="example">
+            <ul>
+                <li>Manzana</li>
+                <li>Pera</li>
+                <li>Banana</li>
+            </ul>
+            <ul>
+                <li>Rojo</li>
+                <li>Azul</li>
+                <li>Verde</li>
+            </ul>
+            <ol>
+                <li>Paso 1</li>
+                <li>Paso 2</li>
+                <li>Paso 3</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="etiqueta" style="background-color:#AFEEEE;">
+        <h3>&lt;table&gt;: Tablas</h3>
+        <p>Sirven para organizar datos en filas y columnas.</p>
+        <div class="example">
+            <table>
+                <tr><th>Nombre</th><th>Edad</th></tr>
+                <tr><td>Ana</td><td>20</td></tr>
+                <tr><td>Luis</td><td>22</td></tr>
+            </table>
+            <table>
+                <tr><th>País</th><th>Capital</th></tr>
+                <tr><td>España</td><td>Madrid</td></tr>
+                <tr><td>Francia</td><td>París</td></tr>
+            </table>
+            <table>
+                <tr><th>Curso</th><th>Duración</th></tr>
+                <tr><td>HTML</td><td>4 semanas</td></tr>
+                <tr><td>CSS</td><td>3 semanas</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <hr>
+
+    <h2>10 Etiquetas nuevas</h2>
+
+    <!-- Video -->
+    <div class="etiqueta" style="background-color:#FFFACD;">
+        <h2>&lt;video&gt;</h2>
+        <p>Se usa para reproducir videos con controles.</p>
+        <div class="example">
+            <video width="320" controls>
+                <source src="video.mp4" type="video/mp4">
+                Tu navegador no soporta video.
+            </video>
+            <video width="200" controls>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+            <video width="400" controls>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <!-- Audio -->
+    <div class="etiqueta" style="background-color:#E6E6FA;">
+        <h2>&lt;audio&gt;</h2>
+        <p>Se usa para reproducir audio en la página.</p>
+        <div class="example">
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+            </audio>
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+            </audio>
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </div>
+
+    <!-- Canvas -->
+    <div class="etiqueta" style="background-color:#D8BFD8;">
+        <h2>&lt;canvas&gt;</h2>
+        <p>Permite dibujar gráficos mediante JavaScript.</p>
+        <div class="example">
+            <canvas id="canvas1" width="150" height="100" style="border:1px solid black;"></canvas>
+            <canvas id="canvas2" width="200" height="100" style="border:1px solid black;"></canvas>
+            <canvas id="canvas3" width="250" height="100" style="border:1px solid black;"></canvas>
+        </div>
+        <script>
+            const c1 = document.getElementById("canvas1").getContext("2d");
+            c1.fillStyle = "blue";
+            c1.fillRect(10,10,100,50);
+
+            const c2 = document.getElementById("canvas2").getContext("2d");
+            c2.fillStyle = "green";
+            c2.fillRect(20,20,150,50);
+
+            const c3 = document.getElementById("canvas3").getContext("2d");
+            c3.fillStyle = "red";
+            c3.fillRect(30,10,180,70);
+        </script>
+    </div>
+
+    <!-- Figure y Figcaption -->
+    <div class="etiqueta" style="background-color:#E0FFFF;">
+        <h2>&lt;figure&gt; y &lt;figcaption&gt;</h2>
+        <p>Se usan para agrupar imágenes y su descripción.</p>
+        <div class="example">
+            <figure>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTOeUpTn3GuGg-kS3Pahjn-RiSAXMh4umCCQ&s" alt="Imagen 1">
+                <figcaption>Descripción 1</figcaption>
+            </figure>
+            <figure>
+                <img src="https://static.semrush.com/blog/uploads/media/cf/8b/cf8b4fc60cd8cce5213c3883cb36a420/html-tags-list.svg" alt="Imagen 2">
+                <figcaption>Descripción 2</figcaption>
+            </figure>
+            <figure>
+                <img src="https://cdn.slidesharecdn.com/ss_thumbnails/claseii-170303024746-thumbnail.jpg?width=640&height=640&fit=bounds" alt="Imagen 3">
+                <figcaption>Descripción 3</figcaption>
+            </figure>
+        </div>
+    </div>
+
+    <!-- Progress -->
+    <div class="etiqueta" style="background-color:#FFDAB9;">
+        <h2>&lt;progress&gt;</h2>
+        <p>Muestra el progreso de una tarea.</p>
+        <div class="example">
+            <progress value="30" max="100"></progress>
+            <progress value="60" max="100"></progress>
+            <progress value="90" max="100"></progress>
+        </div>
+    </div>
+
+    <!-- Meter -->
+    <div class="etiqueta" style="background-color:#F0E68C;">
+        <h2>&lt;meter&gt;</h2>
+        <p>Muestra una medida dentro de un rango.</p>
+        <div class="example">
+            <meter value="0.3" min="0" max="1">30%</meter>
+            <meter value="0.6" min="0" max="1">60%</meter>
+            <meter value="0.9" min="0" max="1">90%</meter>
+        </div>
+    </div>
+
+    <!-- Details y Summary -->
+    <div class="etiqueta" style="background-color:#FFE4E1;">
+        <h2>&lt;details&gt; y &lt;summary&gt;</h2>
+        <p>Permiten mostrar información desplegable.</p>
+        <div class="example">
+            <details>
+                <summary>Más información 1</summary>
+                <p>Contenido 1</p>
+            </details>
+            <details>
+                <summary>Más información 2</summary>
+                <p>Contenido 2</p>
+            </details>
+            <details>
+                <summary>Más información 3</summary>
+                <p>Contenido 3</p>
+            </details>
+        </div>
+    </div>
+
+    <!-- Mark -->
+    <div class="etiqueta" style="background-color:#AFEEEE;">
+        <h2>&lt;mark&gt;</h2>
+        <p>Resalta texto como un marcador.</p>
+        <div class="example">
+            <p>Este texto tiene <mark>resaltado 1</mark>.</p>
+            <p>Otro ejemplo con <mark>resaltado 2</mark>.</p>
+            <p>Y otro más <mark>resaltado 3</mark>.</p>
+        </div>
+    </div>
+</body>
+</html>
